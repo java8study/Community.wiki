@@ -1,1 +1,1 @@
-Welcome to the Community wiki!
+Welcome to the Java Community wiki!
