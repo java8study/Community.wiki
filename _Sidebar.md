@@ -1,7 +1,7 @@
 * [wiki 사용법](https://github.com/Hunnywind/BigGuild/wiki/%EB%AC%B8%EB%B2%95)
 * [프로젝트 세팅](https://github.com/java8study/Community/blob/community-architecture/community-wiki/settings/README.md)
 * Java8 In Action
-  * [Chapter1](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter1/README.md)
+  * [Chapter1](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter1.md)
   * Chapter2
   * Chapter3
   * Chapter4
