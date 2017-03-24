@@ -3,7 +3,7 @@
 * Java8 In Action
   * [Chapter1](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter1.md)
   * Chapter2
-  * Chapter3
+  * [Chapter3](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter3.md)
   * Chapter4
   * Chapter5
   * Chapter6
