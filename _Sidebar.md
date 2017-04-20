@@ -9,6 +9,7 @@
   * Chapter6
   * Chapter7
   * [Chapter8](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/Chapter8.md)
+  * [Chapter9](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/Chapter9.md)
 
 
 
