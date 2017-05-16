@@ -18,8 +18,6 @@
   * [Chapter15](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter15.md)
   * [Chapter16](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter16.md)
 
-* Spring
 
- *[1.1]
   
 
