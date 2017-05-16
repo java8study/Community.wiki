@@ -18,7 +18,7 @@
   * [Chapter15](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter15.md)
   * [Chapter16](https://github.com/java8study/Community/blob/community-architecture/community-wiki/java8InAction/chapter16.md)
 * Toby's Spring
-  * [1주차](https://github.com/java8study/Community/blob/community-architecture/community-wiki/TobysSpring/DAY1.md)
+  * [1주차]
   * [2주차]
   * [3주차]
   * [4주차]
