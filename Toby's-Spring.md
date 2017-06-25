@@ -28,7 +28,7 @@ public class MemberService {
         private TransactionTemplate transactionTemplate;
          
         @Autowired
-         // 구제적인 트랜잭션 매니저의 종류에 상관없이 동일한 트랜잭션 경계설정 기능을 이요할 수 있다.
+         // 구제적인 트랜잭션 매니저의 종류에 상관없이 동일한 트랜잭션 경계설정 기능을 이용할 수 있다.
         public void init(PlatformTransactionManager transactionManager) {
             this.transactionTemplate = new TransactionTemplate(transactionManager);
         }
