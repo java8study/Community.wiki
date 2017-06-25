@@ -20,7 +20,9 @@ Connection의 트랜잭션 API를 이용해서 트랜잭션을 관리해주는 �
 - JtaTransactionManager
 
 ### 코드에 의한 트랜잭션 경계설정
+
 ### 선언적 트랜잭션 경계설정
+
 - aop를 이용한 트랜잭션
 ```
 <tx:advice id="txAdvice" transaction-manager="transactionManager"> 
@@ -47,7 +49,9 @@ Connection의 트랜잭션 API를 이용해서 트랜잭션을 관리해주는 �
 - 클래스의 메소드 > 클래스 > 인터페이스의 메소드 > 인터페이스
 
 ### 트랜잭션 속성
+
 #### propagation : 트랜잭션을 시작하거나 기존 트랜잭션에 참여하는 방법을 결정
+
 ```
 REQUIRED : Default 속성, 미리 시작된 트랜잭션이 있으면 참여하고 없으면 새로 시작한다.
 SUPPORTS : 이미 시작된 트랜잭션ㄴ이 있으면 참여하고 그렇지 않으면 트랜잭션 없이 진행하게 만든다.
@@ -58,14 +62,16 @@ NEVER 트랜잭션을 사용하지 않도록 강제한다.
 ````
 
 #### 트랜잭션 격리수준 : isolation
+
 ```
 DEFAULT : 사용하는 데이터 엑세스 기술 또는 DB 드라이버의 디폴트 설정을 따른다.
 READ_UNCOMMITTED : 가장 낮은 격리수준
 READ_COMMITTED : 가장 많이 사용되는 격리수준 다른 트랜잭션이 커밋하지 않은 정보는 읽을 수 없다.
 REPEATABLE_READ : 하나의 트랜잭션이 읽은 로우를 다른 트랜잭션이 수정하는 것을 막아준다.
 SERIALIZABLE : 가장 강력한 트랜잭션 격리수준. 트랜잭션을 순차적으로 진행시킨다.
-
+```
 #### 트랜잭션 제한시간 : timeout
+
 ```
 값 : 초단위
 ```
