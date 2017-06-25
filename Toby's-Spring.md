@@ -20,6 +20,36 @@ Connection의 트랜잭션 API를 이용해서 트랜잭션을 관리해주는 �
 - JtaTransactionManager
 
 ### 코드에 의한 트랜잭션 경계설정
+````
+public class MemberService {
+ 
+        @Autowired
+        private MemberDao memberDao;
+        private TransactionTemplate transactionTemplate;
+         
+        @Autowired
+         // 구제적인 트랜잭션 매니저의 종류에 상관없이 동일한 트랜잭션 경계설정 기능을 이요할 수 있다.
+        public void init(PlatformTransactionManager transactionManager) {
+            this.transactionTemplate = new TransactionTemplate(transactionManager);
+        }
+         
+        public void addmembers(final List<Member> members) {
+            this.transactionTemplate.execute(new TransactionCallback {
+                public Object doInTransaction(TransactionStatus status) {
+                    // 트랜잭션 안에서 동작하는 코드, 트랜잭션 매니저와 연결되어 있는 모든 DAO는 같은 트랜잭션에 참여한다.
+                    for(Member m : members) {
+                        memberDao.addMember(m);
+                    }
+                    // 정상적으로 작업을 마치고 리턴되면 트랜잭션은 커밋된다.
+                    // 만약 이전에 시작한 트랜잭션에 참여했다면 해당 트랜잭션의 작업을 모두 마칠 때까지 커밋은 보류된다.
+                    // 리턴되기 이전에 예외가 발생하면 트랜잭션은 롤백된다.
+                    return null;
+                }
+            });
+        }         
+        ... 
+}
+````
 
 ### 선언적 트랜잭션 경계설정
 
