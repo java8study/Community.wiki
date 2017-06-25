@@ -47,7 +47,7 @@ Connection의 트랜잭션 API를 이용해서 트랜잭션을 관리해주는 �
 - 클래스의 메소드 > 클래스 > 인터페이스의 메소드 > 인터페이스
 
 ### 트랜잭션 속성
-propagation : 트랜잭션을 시작하거나 기존 트랜잭션에 참여하는 방법을 결정
+#### propagation : 트랜잭션을 시작하거나 기존 트랜잭션에 참여하는 방법을 결정
 ```
 REQUIRED : Default 속성, 미리 시작된 트랜잭션이 있으면 참여하고 없으면 새로 시작한다.
 SUPPORTS : 이미 시작된 트랜잭션ㄴ이 있으면 참여하고 그렇지 않으면 트랜잭션 없이 진행하게 만든다.
@@ -57,7 +57,7 @@ NOT_SUPPORTED : 트랜잭션을 사용하지 않게 한다. 이미 진행중인 
 NEVER 트랜잭션을 사용하지 않도록 강제한다.
 ````
 
-### 트랜잭션 격리수준 : isolation
+#### 트랜잭션 격리수준 : isolation
 ```
 DEFAULT : 사용하는 데이터 엑세스 기술 또는 DB 드라이버의 디폴트 설정을 따른다.
 READ_UNCOMMITTED : 가장 낮은 격리수준
@@ -65,18 +65,18 @@ READ_COMMITTED : 가장 많이 사용되는 격리수준 다른 트랜잭션이 
 REPEATABLE_READ : 하나의 트랜잭션이 읽은 로우를 다른 트랜잭션이 수정하는 것을 막아준다.
 SERIALIZABLE : 가장 강력한 트랜잭션 격리수준. 트랜잭션을 순차적으로 진행시킨다.
 
-### 트랜잭션 제한시간 : timeout
+#### 트랜잭션 제한시간 : timeout
 ```
 값 : 초단위
 ```
 
-### 읽기전용 트랜잭션 : read-only, readOnly
+#### 읽기전용 트랜잭션 : read-only, readOnly
 
 ```
 트랜잭션을 읽기전용으로 설정할 수 있다. 성능을 최적화하기 위해 사용될 수도 있고, 특정 트랜잭션 작업 안에서 쓰기 작업이 일어나는 것을 의도적으로 방지하기 위해 사용
 ```
 
-### 트랜잭션 롤백 예외 : rollback-for, rollbackFor, rollbackForClassName
+#### 트랜잭션 롤백 예외 : rollback-for, rollbackFor, rollbackForClassName
 ```
 선언적 트랜잭션에서는 런타임 예외가 발생하면 롤백한다.
 예외가 발생하지 않거나 체크 예외가 발생하면 커밋한다.
@@ -85,7 +85,7 @@ SERIALIZABLE : 가장 강력한 트랜잭션 격리수준. 트랜잭션을 순�
 @Transactional(readOnly=true, rollbackFor=NoSuchMemberException.class)
 ```
 
-### 트랜잭션 커밋 예외 : no-rollback-for, noRollbackFor, noRollbackForClassName
+#### 트랜잭션 커밋 예외 : no-rollback-for, noRollbackFor, noRollbackForClassName
 ```
 롤백 대상인 런타임 예외를 트랜잭션 커밋 대상으로 지정해준다.
 사용방법은 rollback-for와 동일하다.
