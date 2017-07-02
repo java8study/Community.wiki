@@ -20,7 +20,7 @@
 * Toby's Spring
   * [1주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY1.md)
   * [2주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY2.md)
-  * [3주차]
+  * [3주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY3.md)
   * [4주차]
   * [5주차]
   * [6주차]
