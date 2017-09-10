@@ -24,6 +24,10 @@
   * [4주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY4.md)
   * [5주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY5.md)
   * [6주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY6.md)
+  * [7주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY6.md)
+  * [8주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/Weekly8.md)
+  * [9주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/Weekly9.md)
+  * [10주차](https://github.com/java8study/Community/blob/master/community-wiki/TobysSpring/DAY6.md)
 
   
 
